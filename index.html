@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="拾光計畫：探索活動、收藏靈感與規劃生活。">
+<title>拾光計畫｜把日常靈感變成冒險</title>
+<style>
+:root{--ink:#17211f;--muted:#71807b;--paper:#f6f7f2;--green:#b8d6c2;--deep:#234b40;--lime:#d9ed8a;--line:#e4e9e1;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,"Noto Sans TC",system-ui,sans-serif}
+header{max-width:1180px;margin:auto;padding:26px 28px;display:flex;align-items:center;justify-content:space-between}
+.brand{font-weight:900;letter-spacing:.04em;font-size:20px}.brand span{color:#6e9c7d}
+nav{display:flex;gap:24px;font-size:14px;color:var(--muted)}nav a{color:inherit;text-decoration:none}
+.hero{max-width:1180px;margin:20px auto 54px;padding:58px 7%;border-radius:28px;background:var(--green);position:relative;overflow:hidden;min-height:340px;display:flex;align-items:center}
+.hero:after{content:"✳";position:absolute;right:8%;top:12px;font-size:240px;color:#ffffff55;transform:rotate(15deg)}
+.hero-copy{position:relative;z-index:1;max-width:570px}.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:11px;font-weight:800;color:var(--deep)}
+h1{font-size:clamp(38px,6vw,68px);line-height:1.12;margin:16px 0}.hero p{color:#35564a;line-height:1.8;max-width:440px}
+.btn{border:0;border-radius:999px;padding:13px 21px;background:var(--deep);color:white;font-weight:750;cursor:pointer}.btn:hover{filter:brightness(1.12);transform:translateY(-1px)}
+main{max-width:1180px;margin:auto;padding:0 28px 70px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:22px}.section-head h2{font-size:29px;margin:0 0 7px}.section-head p{margin:0;color:var(--muted);font-size:14px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 25px}.search{flex:1;min-width:220px;border:1px solid var(--line);background:white;border-radius:999px;padding:13px 18px;font:inherit;outline:none}.search:focus{border-color:#7da88a}
+.chip{border:1px solid var(--line);background:white;color:#53635b;border-radius:999px;padding:10px 16px;cursor:pointer}.chip.active{background:var(--deep);color:white;border-color:var(--deep)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column;min-height:250px;transition:.2s}.card:hover{transform:translateY(-4px);box-shadow:0 14px 35px #20382a12}
+.card-top{display:flex;justify-content:space-between;align-items:center}.emoji{width:48px;height:48px;border-radius:15px;background:#eff5ed;display:grid;place-items:center;font-size:25px}.tag{font-size:11px;color:#52765f;background:#edf5ed;border-radius:99px;padding:6px 10px;font-weight:700}
+.card h3{font-size:19px;margin:18px 0 7px}.card p{color:var(--muted);font-size:13px;line-height:1.7;margin:0 0 18px}.meta{font-size:12px;color:#68766f;margin-top:auto;display:flex;gap:12px;flex-wrap:wrap}.card-foot{display:flex;justify-content:space-between;align-items:center;margin-top:17px;padding-top:14px;border-top:1px solid #f0f2ee}
+.save{background:none;border:0;color:#6d7c73;cursor:pointer;font-size:19px}.save.saved{color:#d46b59}.details{background:none;border:0;color:var(--deep);font-weight:800;cursor:pointer}
+.panel{margin-top:56px;background:#e9efe7;border-radius:24px;padding:28px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:20px}.panel h2{margin:0 0 8px}.panel p{margin:0;color:#607168;line-height:1.7;font-size:14px}
+footer{border-top:1px solid var(--line);padding:24px 28px;text-align:center;color:#829087;font-size:12px}
+.empty{grid-column:1/-1;text-align:center;padding:50px;color:var(--muted);background:white;border-radius:18px}
+.modal{position:fixed;inset:0;background:#14231dcc;display:none;place-items:center;padding:20px;z-index:5}.modal.show{display:grid}.modal-box{background:white;border-radius:22px;padding:28px;max-width:460px;width:100%;position:relative}.close{position:absolute;right:18px;top:14px;border:0;background:none;font-size:24px;cursor:pointer}.modal-box p{color:var(--muted);line-height:1.8}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}nav{gap:12px}.hero{margin:10px 16px 40px;padding:42px 8%}}
+@media(max-width:560px){header{padding:20px}nav a:nth-child(2){display:none}.hero{min-height:300px}.grid{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}.panel{grid-template-columns:1fr}.panel .btn{justify-self:start}main{padding:0 18px 50px}}
+</style>
+</head>
+<body>
+<header><div class="brand">✳ 拾光<span>計畫</span></div><nav><a href="#discover">探索活動</a><a href="#saved">我的收藏</a><a href="#about">關於本站</a></nav></header>
+<section class="hero"><div class="hero-copy"><div class="eyebrow">MAKE ROOM FOR SOMETHING NEW</div><h1>把日常靈感，<br>變成下一場冒險。</h1><p>有時候，只需要一個小小的提議，就能讓平凡的一天變得不一樣。挑一件想做的事，出發吧。</p><button class="btn" onclick="document.querySelector('#discover').scrollIntoView({behavior:'smooth'})">開始探索　↗</button></div></section>
+<main>
+<section id="discover"><div class="section-head"><div><div class="eyebrow">FIND YOUR LITTLE MOMENT</div><h2>今天想做點什麼？</h2><p>從一件小事開始，替生活加一點新鮮感。</p></div><div id="count" style="color:var(--muted);font-size:13px"></div></div>
+<div class="tools"><input class="search" id="search" placeholder="搜尋活動、地點或關鍵字…" aria-label="搜尋活動"><div id="filters" style="display:flex;gap:8px;flex-wrap:wrap"></div></div>
+<div class="grid" id="cards"></div></section>
+<section class="panel" id="saved"><div><div class="eyebrow">YOUR PERSONAL LIST</div><h2>收藏你的下一個週末</h2><p>點選活動卡片上的愛心，就能把喜歡的點子留在這裡。收藏會保存在目前使用的瀏覽器中。</p></div><button class="btn" onclick="showSaved()">查看我的收藏</button></section>
+<section id="about" style="padding:48px 0 0"><div class="eyebrow">ABOUT THE PROJECT</div><h2 style="font-size:26px">讓生活多一點探索。</h2><p style="color:var(--muted);line-height:1.9;max-width:650px">「拾光計畫」是一個輕量的生活靈感網站。你可以依照興趣瀏覽活動、搜尋關鍵字、查看活動資訊並收藏想嘗試的點子。內容示範資料可透過 data.json 擴充。</p></section>
+</main><footer>© 2026 拾光計畫 · 把每一天過成值得收藏的片段</footer>
+<div class="modal" id="modal" onclick="if(event.target===this)closeModal()"><div class="modal-box"><button class="close" onclick="closeModal()">×</button><div id="modal-content"></div></div></div>
+<script>
+const fallback = {"site": {"name": "拾光計畫", "tagline": "把日常靈感，變成下一場冒險。", "description": "一個探索活動、收藏靈感與規劃生活的小型入口網站。", "version": "1.0.0"}, "categories": ["全部", "展覽藝文", "戶外散步", "美食探索", "學習充電"], "activities": [{"id": 1, "category": "展覽藝文", "title": "週末美術館散策", "place": "城市藝文中心", "date": "週六・13:30", "duration": "約 2 小時", "description": "放慢腳步，看看不同創作者如何用作品說故事。", "tag": "靈感補給", "emoji": "🎨"}, {"id": 2, "category": "戶外散步", "title": "河岸夕陽散步", "place": "河濱步道", "date": "週日・16:40", "duration": "約 1 小時", "description": "沿著河岸走走，在黃昏時替一週留下溫柔句點。", "tag": "放鬆一下", "emoji": "🌇"}, {"id": 3, "category": "美食探索", "title": "巷弄咖啡店巡禮", "place": "老城區巷弄", "date": "不限時間", "duration": "約 1.5 小時", "description": "找一間喜歡的小店，試試平常不會點的飲品。", "tag": "味蕾探險", "emoji": "☕"}, {"id": 4, "category": "學習充電", "title": "一小時新技能", "place": "家中／圖書館", "date": "平日晚上", "duration": "約 1 小時", "description": "挑一個有興趣的小主題，完成一段短短的自主學習。", "tag": "成長日常", "emoji": "📚"}, {"id": 5, "category": "戶外散步", "title": "城市街角攝影", "place": "市區街道", "date": "週六・上午", "duration": "約 1.5 小時", "description": "帶著手機觀察光影、招牌與日常裡的小細節。", "tag": "捕捉瞬間", "emoji": "📷"}, {"id": 6, "category": "展覽藝文", "title": "手作靈感工作坊", "place": "共享創作空間", "date": "週日・14:00", "duration": "約 2 小時", "description": "用簡單材料動手做，讓腦中的點子有個形狀。", "tag": "動手創作", "emoji": "🧶"}]};
+let activities = fallback.activities, category = "全部", saved = new Set(JSON.parse(localStorage.getItem("shiguang-saved")||"[]")), savedOnly=false;
+const filters=document.getElementById("filters"), cards=document.getElementById("cards"), search=document.getElementById("search");
+function init(){fallback.categories.forEach(c=>{const b=document.createElement("button");b.className="chip"+(c==="全部"?" active":"");b.textContent=c;b.onclick=()=>{category=c;savedOnly=false;document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("active",x===b));render()};filters.appendChild(b)});search.addEventListener("input",render);render()}
+function render(){const q=search.value.trim().toLowerCase();const list=activities.filter(a=>(category==="全部"||a.category===category)&&(!savedOnly||saved.has(a.id))&&[a.title,a.place,a.description,a.category].join(" ").toLowerCase().includes(q));document.getElementById("count").textContent=`顯示 ${list.length} 個靈感`;cards.innerHTML=list.length?"":"<div class='empty'>目前沒有符合條件的活動，試試其他關鍵字吧！</div>";list.forEach(a=>{const el=document.createElement("article");el.className="card";el.innerHTML=`<div class="card-top"><div class="emoji">${a.emoji}</div><span class="tag">${a.tag}</span></div><h3>${a.title}</h3><p>${a.description}</p><div class="meta"><span>⌖ ${a.place}</span><span>◷ ${a.duration}</span></div><div class="card-foot"><button class="details">查看活動 ↗</button><button class="save ${saved.has(a.id)?"saved":""}" aria-label="收藏活動">${saved.has(a.id)?"♥":"♡"}</button></div>`;el.querySelector(".details").onclick=()=>details(a);el.querySelector(".save").onclick=()=>toggle(a.id);cards.appendChild(el)})}
+function toggle(id){saved.has(id)?saved.delete(id):saved.add(id);localStorage.setItem("shiguang-saved",JSON.stringify([...saved]));render()}
+function details(a){document.getElementById("modal-content").innerHTML=`<div class="eyebrow">${a.category}</div><h2>${a.emoji} ${a.title}</h2><p>${a.description}</p><p><b>地點：</b>${a.place}<br><b>建議時間：</b>${a.date}<br><b>所需時間：</b>${a.duration}</p><button class="btn" onclick="toggle(${a.id});closeModal()"> ${saved.has(a.id)?"取消收藏":"收藏這個活動"} </button>`;document.getElementById("modal").classList.add("show")}
+function closeModal(){document.getElementById("modal").classList.remove("show")}
+function showSaved(){savedOnly=true;category="全部";document.querySelectorAll(".chip").forEach((x,i)=>x.classList.toggle("active",i===0));document.getElementById("discover").scrollIntoView({behavior:"smooth"});render()}
+init();
+</script>
+</body></html>
